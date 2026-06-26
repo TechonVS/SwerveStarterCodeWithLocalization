@@ -15,8 +15,8 @@ import org.wpilib.math.kinematics.SwerveModuleVelocity;
 import org.wpilib.math.trajectory.TrapezoidProfile;
 
 public class SwerveModule {
-  private static final double kWheelRadius = 0.0508;
-  private static final int kEncoderResolution = 4096;
+  private static final double kWheelRadius = 0.1016;
+  private static final int kEncoderResolution = 2048;
 
   private static final double kModuleMaxAngularVelocity = Drivetrain.kMaxAngularVelocity;
   private static final double kModuleMaxAngularAcceleration =
